@@ -61,7 +61,7 @@ class php::fpm (
     ],
   }
 
-  if $version != '8.5' {
+  if versioncmp($version, '8.5') < 0 {
     package{ "php${version}-opcache":
       ensure  => 'present',
       require => [
