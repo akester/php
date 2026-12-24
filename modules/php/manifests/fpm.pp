@@ -51,6 +51,7 @@ class php::fpm (
     "php${version}-common",
     "php${version}-sqlite",
     "php${version}-intl",
+    "php${version}-pgsql",
     'php-pear',
     'composer',
   ]
